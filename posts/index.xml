@@ -6,7 +6,7 @@
     <description>Recent content in Posts on ibloggy.net</description>
     <generator>Hugo</generator>
     <language>it-IT</language>
-    <lastBuildDate>Thu, 26 Nov 2026 13:26:16 +1000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:02:59 +1000</lastBuildDate>
     <atom:link href="https://ibloggy.net/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Siamo Live!</title>
@@ -48,6 +48,14 @@ Ho avuto dei momenti di sconforto lo ammetto, ma alla fine, non ho mai mollato e
 &lt;blockquote&gt;
 &lt;p&gt;I siti statici, come quelli realizzati con Hugo, offrono numerosi vantaggi rispetto alle tradizionali piattaforme CMS come WordPress. Essendo generati direttamente in HTML, CSS e JavaScript, garantiscono prestazioni elevate, tempi di caricamento estremamente rapidi e un’esperienza di navigazione più fluida. Non richiedendo database o elaborazioni lato server, sono anche più sicuri, meno esposti ad attacchi informatici e richiedono pochissima manutenzione. Inoltre, sono facilmente versionabili e gestibili attraverso Git, consentendo di automatizzare la pubblicazione tramite strumenti come GitHub Actions. Il risultato è una soluzione moderna, leggera, scalabile ed economica, ideale per chi desidera un sito veloce, affidabile e semplice da mantenere nel tempo.&lt;/p&gt;
 &lt;/blockquote&gt;</description>
+    </item>
+    <item>
+      <title>Buona estate a tutti</title>
+      <link>https://ibloggy.net/posts/estate/</link>
+      <pubDate>Tue, 01 Dec 2026 07:00:59 +1000</pubDate>
+      <guid>https://ibloggy.net/posts/estate/</guid>
+      <description>&lt;p&gt;Ed eccoci qui a festeggiare ancora una volta l’arrivo dell’estate! Sì, perché qui in Australia il 1° dicembre è ufficialmente il primo giorno d’estate.&lt;/p&gt;
+&lt;p&gt;Essendo nell’emisfero sud, qui le stagioni sono invertite rispetto all’Italia, all’Europa, al Giappone e al Nord America. Fin qui tutto chiaro. Quello che forse non tutti sanno è che in Australia le stagioni non iniziano nei giorni del solstizio o dell’equinozio, come siamo abituati a pensare in Italia: il 21 marzo, il 21 giugno, il 21 settembre e il 21 dicembre. Qui, ufficialmente, iniziano sempre il primo giorno di un mese, con le stagioni invertite rispetto alle nostre.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Vegemite.</title>

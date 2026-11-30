@@ -6,7 +6,7 @@
     <description>Recent content on ibloggy.net</description>
     <generator>Hugo</generator>
     <language>en-US</language>
-    <lastBuildDate>Thu, 26 Nov 2026 13:26:16 +1000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:02:59 +1000</lastBuildDate>
     <atom:link href="https://ibloggy.net/en/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>We&#39;re Live!</title>
@@ -45,6 +45,14 @@
 &lt;blockquote&gt;
 &lt;p&gt;Static sites, such as those built with Hugo, offer many advantages over traditional CMS platforms like WordPress. Because they&amp;rsquo;re generated directly as HTML, CSS and JavaScript, they deliver high performance, very fast load times and a smoother browsing experience. They don&amp;rsquo;t require a database or server-side processing, which also makes them more secure, less exposed to attacks and easier to maintain. They&amp;rsquo;re also easy to version and manage with Git, and can be published automatically using tools such as GitHub Actions. The result is a modern, lightweight, scalable and affordable solution—ideal for anyone who wants a fast, reliable website that&amp;rsquo;s easy to maintain.&lt;/p&gt;
 &lt;/blockquote&gt;</description>
+    </item>
+    <item>
+      <title>Happy summer, everyone!</title>
+      <link>https://ibloggy.net/en/posts/estate/</link>
+      <pubDate>Tue, 01 Dec 2026 07:00:59 +1000</pubDate>
+      <guid>https://ibloggy.net/en/posts/estate/</guid>
+      <description>&lt;p&gt;Here we are, celebrating the arrival of summer once again! Yes, because here in Australia, 1 December is officially the first day of summer.&lt;/p&gt;
+&lt;p&gt;Since Australia is in the Southern Hemisphere, the seasons here are the opposite of those in Italy, Europe, Japan and North America. So far, so clear. But what some people may not know is that in Australia, the seasons don&amp;rsquo;t begin on the solstices or equinoxes, as we&amp;rsquo;re used to in Italy: 21 March, 21 June, 21 September and 21 December. Here, the official seasons always begin on the first day of a month, and are opposite to those in the Northern Hemisphere.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Vegemite.</title>
