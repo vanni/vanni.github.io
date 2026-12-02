@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ibloggy.net/authors/</loc>
-    <lastmod>2026-11-30T20:02:59+10:00</lastmod>
+    <lastmod>2026-12-02T10:49:51+10:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="it-IT"
@@ -13,6 +13,97 @@
                 rel="alternate"
                 hreflang="en-US"
                 href="https://ibloggy.net/en/authors/"
+                />
+  </url><url>
+    <loc>https://ibloggy.net/tags/family/</loc>
+    <lastmod>2026-12-02T10:49:51+10:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="it-IT"
+                href="https://ibloggy.net/tags/family/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ibloggy.net/en/tags/family/"
+                />
+  </url><url>
+    <loc>https://ibloggy.net/</loc>
+    <lastmod>2026-12-02T10:49:51+10:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="it-IT"
+                href="https://ibloggy.net/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ibloggy.net/en/"
+                />
+  </url><url>
+    <loc>https://ibloggy.net/posts/family-interviews-sammy/</loc>
+    <lastmod>2026-12-02T10:49:51+10:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="it-IT"
+                href="https://ibloggy.net/posts/family-interviews-sammy/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ibloggy.net/en/posts/family-interviews-sammy/"
+                />
+  </url><url>
+    <loc>https://ibloggy.net/tags/lifeoz/</loc>
+    <lastmod>2026-12-02T10:49:51+10:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="it-IT"
+                href="https://ibloggy.net/tags/lifeoz/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ibloggy.net/en/tags/lifeoz/"
+                />
+  </url><url>
+    <loc>https://ibloggy.net/posts/</loc>
+    <lastmod>2026-12-02T10:49:51+10:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="it-IT"
+                href="https://ibloggy.net/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ibloggy.net/en/posts/"
+                />
+  </url><url>
+    <loc>https://ibloggy.net/tags/</loc>
+    <lastmod>2026-12-02T10:49:51+10:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="it-IT"
+                href="https://ibloggy.net/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ibloggy.net/en/tags/"
+                />
+  </url><url>
+    <loc>https://ibloggy.net/authors/vanni/</loc>
+    <lastmod>2026-12-02T10:49:51+10:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="it-IT"
+                href="https://ibloggy.net/authors/vanni/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://ibloggy.net/en/authors/vanni/"
                 />
   </url><url>
     <loc>https://ibloggy.net/posts/estate/</loc>
@@ -26,71 +117,6 @@
                 rel="alternate"
                 hreflang="en-US"
                 href="https://ibloggy.net/en/posts/estate/"
-                />
-  </url><url>
-    <loc>https://ibloggy.net/</loc>
-    <lastmod>2026-11-30T20:02:59+10:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="it-IT"
-                href="https://ibloggy.net/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://ibloggy.net/en/"
-                />
-  </url><url>
-    <loc>https://ibloggy.net/tags/lifeoz/</loc>
-    <lastmod>2026-11-30T20:02:59+10:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="it-IT"
-                href="https://ibloggy.net/tags/lifeoz/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://ibloggy.net/en/tags/lifeoz/"
-                />
-  </url><url>
-    <loc>https://ibloggy.net/posts/</loc>
-    <lastmod>2026-11-30T20:02:59+10:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="it-IT"
-                href="https://ibloggy.net/posts/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://ibloggy.net/en/posts/"
-                />
-  </url><url>
-    <loc>https://ibloggy.net/tags/</loc>
-    <lastmod>2026-11-30T20:02:59+10:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="it-IT"
-                href="https://ibloggy.net/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://ibloggy.net/en/tags/"
-                />
-  </url><url>
-    <loc>https://ibloggy.net/authors/vanni/</loc>
-    <lastmod>2026-11-30T20:02:59+10:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="it-IT"
-                href="https://ibloggy.net/authors/vanni/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://ibloggy.net/en/authors/vanni/"
                 />
   </url><url>
     <loc>https://ibloggy.net/posts/vegemite/</loc>
